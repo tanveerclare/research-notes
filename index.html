@@ -14,40 +14,81 @@
       <p class="subtitle">A simple, growing notebook for concise summaries and ideas I am learning about.</p>
     </header>
 
-    <!-- Topic Cards -->
-    <!-- To add a new topic: duplicate a file inside /topics/, then copy one <li> block below and update the link, title, and summary. -->
-    <section aria-label="Topics">
+    <!-- To add a new topic: duplicate a file inside /topics/, then copy a <li> card into the matching category below. -->
+
+    <!-- Category: AI -->
+    <section class="category" aria-labelledby="cat-ai">
+      <h2 class="category-title" id="cat-ai">AI</h2>
       <ul class="topic-list">
         <li>
           <a class="topic-card" href="topics/ai-foundations.html">
-            <h2>AI Foundations</h2>
+            <h3>AI Foundations</h3>
             <p>What AI and LLMs do, plus the core ideas of tokens, context windows, and parameters.</p>
           </a>
         </li>
 
         <li>
           <a class="topic-card" href="topics/how-llms-think.html">
-            <h2>How LLMs Think</h2>
+            <h3>How LLMs Think</h3>
             <p>Next-token prediction, attention, and why language models sometimes hallucinate.</p>
           </a>
         </li>
 
         <li>
           <a class="topic-card" href="topics/prompt-engineering.html">
-            <h2>Prompt Engineering</h2>
+            <h3>Prompt Engineering</h3>
             <p>Practical habits for giving clear context, few-shot examples, and iterating on outputs.</p>
           </a>
         </li>
+      </ul>
+    </section>
 
-        <!--
+    <!-- Category: Web Dev -->
+    <section class="category" aria-labelledby="cat-web-dev">
+      <h2 class="category-title" id="cat-web-dev">Web Dev</h2>
+      <p class="empty-note">No notes yet. Add your first Web Dev topic in <code>topics/</code> and link it here.</p>
+      <!--
+      <ul class="topic-list">
         <li>
-          <a class="topic-card" href="topics/new-topic.html">
-            <h2>New Topic Title</h2>
+          <a class="topic-card" href="topics/your-topic.html">
+            <h3>Topic Title</h3>
             <p>One-line summary of what this note covers.</p>
           </a>
         </li>
-        -->
       </ul>
+      -->
+    </section>
+
+    <!-- Category: Ecom -->
+    <section class="category" aria-labelledby="cat-ecom">
+      <h2 class="category-title" id="cat-ecom">Ecom</h2>
+      <p class="empty-note">No notes yet. Add your first Ecom topic in <code>topics/</code> and link it here.</p>
+      <!--
+      <ul class="topic-list">
+        <li>
+          <a class="topic-card" href="topics/your-topic.html">
+            <h3>Topic Title</h3>
+            <p>One-line summary of what this note covers.</p>
+          </a>
+        </li>
+      </ul>
+      -->
+    </section>
+
+    <!-- Category: Electricity -->
+    <section class="category" aria-labelledby="cat-electricity">
+      <h2 class="category-title" id="cat-electricity">Electricity</h2>
+      <p class="empty-note">No notes yet. Add your first Electricity topic in <code>topics/</code> and link it here.</p>
+      <!--
+      <ul class="topic-list">
+        <li>
+          <a class="topic-card" href="topics/your-topic.html">
+            <h3>Topic Title</h3>
+            <p>One-line summary of what this note covers.</p>
+          </a>
+        </li>
+      </ul>
+      -->
     </section>
 
     <footer class="site-footer">
