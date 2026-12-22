@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Research Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Site Header -->
+    <header class="site-header">
+      <h1>My Research Notes</h1>
+      <p class="subtitle">A simple, growing notebook for concise summaries and ideas I am learning about.</p>
+    </header>
+
+    <!-- Topic Cards -->
+    <!-- To add a new topic: duplicate a file inside /topics/, then copy one <li> block below and update the link, title, and summary. -->
+    <section aria-label="Topics">
+      <ul class="topic-list">
+        <li>
+          <a class="topic-card" href="topics/ai-foundations.html">
+            <h2>AI Foundations</h2>
+            <p>What AI and LLMs do, plus the core ideas of tokens, context windows, and parameters.</p>
+          </a>
+        </li>
+
+        <li>
+          <a class="topic-card" href="topics/how-llms-think.html">
+            <h2>How LLMs Think</h2>
+            <p>Next-token prediction, attention, and why language models sometimes hallucinate.</p>
+          </a>
+        </li>
+
+        <li>
+          <a class="topic-card" href="topics/prompt-engineering.html">
+            <h2>Prompt Engineering</h2>
+            <p>Practical habits for giving clear context, few-shot examples, and iterating on outputs.</p>
+          </a>
+        </li>
+
+        <!--
+        <li>
+          <a class="topic-card" href="topics/new-topic.html">
+            <h2>New Topic Title</h2>
+            <p>One-line summary of what this note covers.</p>
+          </a>
+        </li>
+        -->
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <p>Static HTML &amp; CSS notes — built for easy reading on mobile and desktop.</p>
+    </footer>
+  </main>
+</body>
+</html>
