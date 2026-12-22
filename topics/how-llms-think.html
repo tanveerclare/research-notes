@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How LLMs Think — My Research Notes</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Navigation back to the home page -->
+    <a class="back-link" href="../index.html">← Back to Home</a>
+
+    <!-- Topic Header -->
+    <header class="site-header">
+      <h1>How LLMs Think</h1>
+      <p class="subtitle">Next-token prediction, attention, and why confident answers can still be wrong.</p>
+    </header>
+
+    <!-- Main Content -->
+    <article>
+      <section>
+        <h2>Next-Token Prediction</h2>
+        <p>
+          At its core, an LLM generates text one token at a time. Given everything that has appeared so far, it calculates a probability score for every possible next token and picks one. Repeating this loop quickly produces full paragraphs, summaries, or code.
+        </p>
+      </section>
+
+      <section>
+        <h2>Attention</h2>
+        <p>
+          Attention is the mechanism that lets a model weigh which earlier tokens matter most when predicting the next one. For example, in a long sentence, attention helps the model link a pronoun like "it" back to the right noun so the reply stays coherent across the context window.
+        </p>
+      </section>
+
+      <section>
+        <h2>Why Models Sometimes Hallucinate</h2>
+        <p>
+          Because an LLM optimizes for text that sounds plausible given the pattern, it does not automatically know when it lacks a real fact. When a question touches obscure details, ambiguous instructions, or outdated information, the model may still stitch together a fluent, confident-sounding answer that is actually invented—known as a hallucination.
+        </p>
+        <ul>
+          <li>Give the model reliable source text when accuracy matters.</li>
+          <li>Ask it to say "I don't know" if the answer isn't supported.</li>
+          <li>Double-check dates, numbers, and citations against primary sources.</li>
+        </ul>
+      </section>
+
+      <!-- Editable Personal Notes Section -->
+      <!-- Add your own thoughts, open questions, or links below. -->
+      <section class="notes-box" aria-labelledby="takeaways-heading">
+        <h2 id="takeaways-heading">My Questions &amp; Takeaways</h2>
+        <ul>
+          <li>Which kinds of tasks in my work are most prone to hallucinations?</li>
+          <li>Key takeaway: Fluency does not equal certainty—treat LLM outputs as drafts to verify.</li>
+          <li><em>Add another question or takeaway here…</em></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
