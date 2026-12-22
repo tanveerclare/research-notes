@@ -13,14 +13,16 @@
   - `topics/<slug>.html` — Individual topic pages
 
 ## Design & Page Rules
-- Mobile-first reading: 18px base font, 1.6 line height, 680px max width, generous padding.
+- Mobile-first reading: 18px base font, 1.6 line height, 680px max width.
+- **Keep minimum border-radius, margin, and padding** — favor tight, clean, compact spacing and sharp/subtle corners across cards, sections, and containers.
 - Preserve automatic dark and light mode via `prefers-color-scheme` in `style.css`.
+- Categories on `index.html`: **AI**, **Web Dev**, **Ecom**, and **Electricity**. Place every topic card under its matching category.
 - Every topic page must:
   - Link to `../style.css`
   - Start with `<a class="back-link" href="../index.html">← Back to Home</a>`
   - End with a `<section class="notes-box">` titled **My Questions & Takeaways**
 - Keep HTML clean and well-commented so new pages are easy to duplicate and edit.
-- Whenever adding a new topic page, also add a matching clickable card to `index.html`.
+- Whenever adding a new topic page, also add a matching clickable card under the right category in `index.html`.
 
 ## Git & Deployment
 - Repository: `tanveerclare/research-notes` (branch: `main`, deployed via GitHub Pages).
