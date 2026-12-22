@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Foundations — My Research Notes</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Navigation back to the home page -->
+    <a class="back-link" href="../index.html">← Back to Home</a>
+
+    <!-- Topic Header -->
+    <header class="site-header">
+      <h1>AI Foundations</h1>
+      <p class="subtitle">What AI and large language models do, and three building blocks to know first.</p>
+    </header>
+
+    <!-- Main Content -->
+    <article>
+      <section>
+        <h2>What AI &amp; LLMs Do</h2>
+        <p>
+          Artificial Intelligence (AI) is software that learns patterns from data to perform tasks that usually require human judgment, such as recognizing images, translating text, or making recommendations.
+        </p>
+        <p>
+          A Large Language Model (LLM) is a specific kind of AI trained on massive amounts of text. Instead of following hand-written grammar rules, it learns statistical patterns in language so it can summarize, explain, draft, code, and answer questions in plain language.
+        </p>
+      </section>
+
+      <section>
+        <h2>3 Core Concepts</h2>
+        <div class="concept-list">
+          <div class="concept-item">
+            <h3>Tokens</h3>
+            <p>
+              LLMs do not read whole sentences or even whole words at once. They break text into small chunks called tokens—roughly a word or part of a word (about 4 characters of English text on average).
+            </p>
+          </div>
+
+          <div class="concept-item">
+            <h3>Context Window</h3>
+            <p>
+              The context window is the model's short-term memory: the maximum number of tokens it can look at in a single conversation, including your prompt, attached notes, and its own replies.
+            </p>
+          </div>
+
+          <div class="concept-item">
+            <h3>Parameters</h3>
+            <p>
+              Parameters are the millions or billions of adjustable numbers inside the model learned during training. Together, they store the patterns the model uses to interpret input and generate responses.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editable Personal Notes Section -->
+      <!-- Add your own thoughts, open questions, or links below. -->
+      <section class="notes-box" aria-labelledby="takeaways-heading">
+        <h2 id="takeaways-heading">My Questions &amp; Takeaways</h2>
+        <ul>
+          <li>How does a larger context window change the way I can feed long notes into an LLM?</li>
+          <li>Key takeaway: LLMs work on tokens and learned probabilities rather than storing exact copies of documents.</li>
+          <li><em>Add another question or takeaway here…</em></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
